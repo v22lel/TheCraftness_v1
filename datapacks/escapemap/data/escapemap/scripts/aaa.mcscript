@@ -1,3 +1,6 @@
+const CENTER = '-67 -35 48'
+const SPAWN = '-131 -38 118'
+
 const village_yard_id = 1
 const village_yard = Map{
     "x":"-31",
@@ -73,7 +76,7 @@ const radiation = Map{
     "x":"-35",
     "y":"-45",
     "z":"-4",
-    "dx":"36",
+    "dx":"35",
     "dy":"21",
     "dz":"27"
 }

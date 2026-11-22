@@ -7,3 +7,4 @@
 execute positioned -67 -35 48 as @a[distance=300..,gamemode=adventure] at @s as @e[type=#boat,distance=..2] run kill @s
 execute positioned -67 -35 48 as @a[distance=300..,gamemode=adventure] at @s run effect give @s minecraft:blindness 5 255
 execute positioned -67 -35 48 as @a[distance=300..,gamemode=adventure] at @s run tp @s -131 -38 118
+execute positioned -67 -35 48 as @a[distance=300..,gamemode=adventure] at @s run function escapemap:boat/docks/reset

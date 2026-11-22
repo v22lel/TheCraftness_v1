@@ -164,5 +164,8 @@ as (@a) {
 /setblock -5 -36 11 lever[facing=west,face=floor,powered=false]
 /setblock -4 -38 11 air destroy
 
+/function escapemap:puzzles/radiation/geiger/reset
+/function escapemap:puzzles/radiation/nonsense_secret/reset
+
 #file: ./onitemframe
 /function escapemap:puzzles/radiation/valve/onitemframe

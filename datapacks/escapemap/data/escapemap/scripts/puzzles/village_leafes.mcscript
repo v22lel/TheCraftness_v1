@@ -1,0 +1,60 @@
+#file: ./village_leafes/reset
+/setblock -59 -41 27 orange_poplar_leaves
+/setblock -59 -40 28 orange_poplar_leaves
+/setblock -59 -41 28 orange_poplar_leaves
+/setblock -60 -40 29 orange_poplar_leaves
+/setblock -59 -39 29 orange_poplar_leaves
+/setblock -59 -41 29 orange_poplar_leaves
+/setblock -57 -40 28 orange_poplar_leaves
+/setblock -57 -40 29 orange_poplar_leaves
+/setblock -57 -40 30 orange_poplar_leaves
+/setblock -58 -41 29 orange_poplar_leaves
+/setblock -58 -41 28 yellow_poplar_leaves
+/setblock -60 -41 30 yellow_poplar_leaves
+/setblock -59 -40 30 yellow_poplar_leaves
+/setblock -59 -40 29 red_poplar_leaves
+/setblock -58 -40 29 red_poplar_leaves
+/setblock -57 -39 29 red_poplar_leaves
+/setblock -56 -41 29 red_poplar_leaves
+/setblock -57 -41 30 red_poplar_leaves
+/clone -125 -48 107 -125 -48 107 -69 -42 17
+
+
+#file: ./village_leafes/blow
+/advancement revoke @s only escapemap:use_leaf_rocket
+/setblock -59 -41 27 air
+/particle orange_poplar_leaves -59 -41 27 0.5 0.5 0.5 1 100 normal
+/setblock -59 -40 28 air
+/particle orange_poplar_leaves -59 -40 28 0.5 0.5 0.5 1 100 normal
+/setblock -59 -41 28 air
+/particle orange_poplar_leaves -59 -41 28 0.5 0.5 0.5 1 100 normal
+/setblock -60 -40 29 air
+/particle orange_poplar_leaves -60 -40 29 0.5 0.5 0.5 1 100 normal
+/setblock -59 -39 29 air
+/particle orange_poplar_leaves -59 -39 29 0.5 0.5 0.5 1 100 normal
+/setblock -59 -41 29 air
+/particle orange_poplar_leaves -59 -41 29 0.5 0.5 0.5 1 100 normal
+/setblock -57 -40 28 air
+/particle orange_poplar_leaves -57 -40 28 0.5 0.5 0.5 1 100 normal
+/setblock -57 -40 29 air
+/particle orange_poplar_leaves -57 -40 29 0.5 0.5 0.5 1 100 normal
+/setblock -57 -40 30 air
+/particle orange_poplar_leaves -57 -40 30 0.5 0.5 0.5 1 100 normal
+/setblock -58 -41 29 air
+/particle orange_poplar_leaves -58 -41 29 0.5 0.5 0.5 1 100 normal
+/setblock -58 -41 28 air
+/particle yellow_poplar_leaves -58 -41 28 0.5 0.5 0.5 1 100 normal
+/setblock -60 -41 30 air
+/particle yellow_poplar_leaves -60 -41 30 0.5 0.5 0.5 1 100 normal
+/setblock -59 -40 30 air
+/particle yellow_poplar_leaves -59 -40 30 0.5 0.5 0.5 1 100 normal
+/setblock -59 -40 29 air
+/particle red_poplar_leaves -59 -40 29 0.5 0.5 0.5 1 100 normal
+/setblock -58 -40 29 air
+/particle red_poplar_leaves -58 -40 29 0.5 0.5 0.5 1 100 normal
+/setblock -57 -39 29 air
+/particle red_poplar_leaves -57 -39 29 0.5 0.5 0.5 1 100 normal
+/setblock -56 -41 29 air
+/particle red_poplar_leaves -56 -41 29 0.5 0.5 0.5 1 100 normal
+/setblock -57 -41 30 air
+/particle red_poplar_leaves -57 -41 30 0.5 0.5 0.5 1 100 normal

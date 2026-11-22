@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "used_leaf_rocket": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": "minecraft:firework_rocket",
+            "predicates": {
+              "minecraft:custom_data": {
+                "puzzle": {
+                  "id": "leaf_rocket"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "escapemap:puzzles/village_leafes/blow"
+  }
+}

@@ -6,4 +6,5 @@
 ######
 function escapemap:boat/world_end/tick
 function escapemap:boat/docks/tick
+function escapemap:boat/sink/tick
 execute as @a[gamemode=adventure,nbt=!{RootVehicle:{Entity:{id:"minecraft:spruce_boat"}}}] at @s if block ~ ~ ~ water run ride @s mount @e[type=#minecraft:boat,sort=nearest,limit=1]

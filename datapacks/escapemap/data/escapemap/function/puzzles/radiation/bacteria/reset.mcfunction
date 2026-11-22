@@ -9,6 +9,7 @@ kill @e[tag=lab_interaction]
 summon interaction -14.50 -43.00 1.50 {width:1f,height:0.3f,Tags:["lab_bacteria","lab_interaction"]}
 summon interaction -7.5 -43.00 -0.5 {width:1f,height:0.3f,Tags:["lab_petri","lab_interaction"]}
 summon interaction -6.5 -44.00 -0.5 {width:1.01,height:1.01,Tags:["lab_guard","lab_interaction"]}
+summon interaction -6.5 -43 -0.5 {width:0.4,height:0.8,Tags:["lab_guard2", "lab_interaction"]}
 summon interaction -11.5 -45.00 18.5 {width:1,height:0.4,Tags:["lab_growth1","lab_interaction"]}
 summon interaction -18.5 -45.00 20.5 {width:1,height:0.4,Tags:["lab_growth2","lab_interaction"]}
 summon interaction -34.5 -44.00 12.5 {width:1.01,height:2.0,Tags:["lab_door","lab_interaction"]}

@@ -27,5 +27,11 @@
       "minecraft:pipe"
     ],
     "stream": true
+  },
+  "erreur": {
+    "sounds": [
+      "minecraft:erreur"
+    ],
+    "stream": true
   }
 }

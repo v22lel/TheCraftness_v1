@@ -6,4 +6,5 @@
 ######
 execute at @s if entity @e[tag=boat_marker,tag=spawn_dock,limit=1,distance=..8] if score spawn_dock dock_state matches 0 run function escapemap:boat/docks/call_boat/spawn_dock
 execute at @s if entity @e[tag=boat_marker,tag=lighthouse_dock,limit=1,distance=..8] if score lighthouse_dock dock_state matches 0 run function escapemap:boat/docks/call_boat/lighthouse_dock
-execute at @s if entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=..5] if score jungle_dock dock_state matches 0 run function escapemap:boat/docks/call_boat/jungle_dock
+execute at @s if entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=..15] if score jungle_dock dock_state matches 0 run function escapemap:boat/docks/call_boat/jungle_dock
+execute at @s if entity @e[tag=boat_marker,tag=village_dock,limit=1,distance=..8] if score village_dock dock_state matches 0 run function escapemap:boat/docks/call_boat/village_dock

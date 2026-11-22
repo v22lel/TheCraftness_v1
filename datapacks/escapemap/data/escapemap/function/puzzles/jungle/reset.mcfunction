@@ -9,3 +9,5 @@ function escapemap:puzzles/jungle/map_input/reset
 scoreboard players set P jungle_complete 0
 setblock 22 -36 118 waxed_oxidized_copper_bulb[lit=false,powered=false]
 function escapemap:laser/jungle/reset
+function escapemap:puzzles/jungle/dock_notes/reset
+function escapemap:puzzles/jungle/dock_door/reset

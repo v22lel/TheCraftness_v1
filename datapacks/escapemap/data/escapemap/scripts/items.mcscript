@@ -39,3 +39,10 @@
 
 #file: ./items/boat_horn
 /give @s goat_horn[instrument={sound_event:"minecraft:item.goat_horn.sound.6",range:256.0f,use_duration:50.0f,description:{"translate":"instrument.minecraft.yearn_goat_horn"}},custom_name={"bold":true,"color":"dark_gray","fallback":"Boat Horn","translate":"item.escapemap.boat_horn"},custom_data={puzzle:{id:"boat_horn",persistent:1b}},use_cooldown={seconds:50,cooldown_group:"boat_horn_cooldown"}] 1
+
+#file: ./items/fast_boat_horn
+/give @s goat_horn[instrument={sound_event:"minecraft:item.goat_horn.sound.6",range:256.0f,use_duration:1.0f,description:{"translate":"instrument.minecraft.yearn_goat_horn"}},custom_name={"bold":true,"color":"dark_gray","fallback":"Boat Horn","translate":"item.escapemap.boat_horn"},custom_data={puzzle:{id:"boat_horn",persistent:1b}},use_cooldown={seconds:1,cooldown_group:"fast_boat_horn_cooldown"}] 1
+
+#file: ./items/firework
+/give @s firework_rocket[custom_data={puzzle:{id:"leaf_rocket",persistent:1b}},can_place_on=[{blocks:"brown_wool_slab"}],fireworks={flight_duration:255}] 1
+

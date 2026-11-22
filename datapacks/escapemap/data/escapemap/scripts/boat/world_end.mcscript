@@ -6,5 +6,6 @@ positioned($(CENTER)) {
         }
         /effect give @s minecraft:blindness 5 255
         /tp @s $(SPAWN)
+        /function escapemap:boat/docks/reset
     }
 }

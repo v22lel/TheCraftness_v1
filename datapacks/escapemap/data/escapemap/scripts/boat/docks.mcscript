@@ -147,6 +147,54 @@ dock_state jungle_dock = 2
 /setblock 11 -41 134 air
 
 
+#file: ./docks/call_boat/village_dock
+/kill @e[tag=calledBoat]
+/function escapemap:boat/docks/close_all
+
+/schedule clear escapemap:boat/docks/summon/village_dock
+/schedule clear escapemap:boat/docks/particle/village_dock
+/schedule clear escapemap:boat/docks/particle_post/village_dock
+/schedule function escapemap:boat/docks/particle/village_dock 42t append
+/schedule function escapemap:boat/docks/particle/village_dock 60t append
+/schedule function escapemap:boat/docks/particle/village_dock 70t append
+/schedule function escapemap:boat/docks/particle/village_dock 80t append
+/schedule function escapemap:boat/docks/particle/village_dock 90t append
+/schedule function escapemap:boat/docks/particle/village_dock 95t append
+/schedule function escapemap:boat/docks/particle/village_dock 100t append
+/schedule function escapemap:boat/docks/particle/village_dock 105t append
+/schedule function escapemap:boat/docks/particle/village_dock 110t append
+/schedule function escapemap:boat/docks/particle/village_dock 115t append
+/schedule function escapemap:boat/docks/summon/village_dock 120t replace
+/schedule function escapemap:boat/docks/particle_post/village_dock 125t append
+/schedule function escapemap:boat/docks/particle_post/village_dock 130t append
+/schedule function escapemap:boat/docks/complete/village_dock 135t append
+dock_state village_dock = 1
+
+
+#file: ./docks/particle/village_dock
+/particle minecraft:bubble -62.1 -43.25 11 0.7 0 0.7 0.3 75 normal
+/particle minecraft:snowflake -62.1 -44.5 11 0.7 0 0.7 0.1 75 normal
+
+
+#file: ./docks/post_particle/village_dock
+/particle minecraft:bubble {x} -43 {z} 0.7 0 0.7 0.3 75 normal
+/particle minecraft:snowflake {x} -44 {z} 0.7 0 0.7 0.1 75 normal
+
+
+#file: ./docks/summon/village_dock
+/kill @e[tag=calledBoat]
+/particle minecraft:bubble_pop -62.1 -43.5 11 1 0 1 0.2 100 normal
+/summon minecraft:spruce_boat -62.1 -52.286 11 {Motion:[0.0,3.5,0.0],Tags:["calledBoat"],Invulnerable:1}
+
+
+#file: ./docks/complete/village_dock
+dock_state village_dock = 2
+/setblock -62 -41 12 air
+/setblock -63 -41 12 air
+/setblock -62 -42 12 air
+/setblock -63 -42 12 air
+
+
 #file: ./docks/tick
 //boat listener for spawn_dock
 if(dock_state spawn_dock == 0) {
@@ -197,7 +245,7 @@ dock_state lighthouse_dock = 0
 //boat listener for jungle_dock
 if(dock_state jungle_dock == 0) {
 at(@a[gamemode=adventure,nbt={RootVehicle:{Entity:{id:"minecraft:spruce_boat"}}}]) {
-if('entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=..12]') {
+if('entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=..20]') {
 /setblock 12 -42 135 air
 /setblock 12 -41 135 air
 /setblock 11 -42 134 air
@@ -206,12 +254,31 @@ dock_state jungle_dock = 2
 }}}
 if(dock_state jungle_dock == 2) {
 at(@a[gamemode=adventure,nbt={RootVehicle:{Entity:{id:"minecraft:spruce_boat"}}}]) {
-if('entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=12..]') {
+if('entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=20..]') {
 /setblock 12 -42 135 barrier
 /setblock 12 -41 135 barrier
 /setblock 11 -42 134 barrier
 /setblock 11 -41 134 barrier
 dock_state jungle_dock = 0
+}}}
+//boat listener for village_dock
+if(dock_state village_dock == 0) {
+at(@a[gamemode=adventure,nbt={RootVehicle:{Entity:{id:"minecraft:spruce_boat"}}}]) {
+if('entity @e[tag=boat_marker,tag=village_dock,limit=1,distance=..12]') {
+/setblock -62 -41 12 air
+/setblock -63 -41 12 air
+/setblock -62 -42 12 air
+/setblock -63 -42 12 air
+dock_state village_dock = 2
+}}}
+if(dock_state village_dock == 2) {
+at(@a[gamemode=adventure,nbt={RootVehicle:{Entity:{id:"minecraft:spruce_boat"}}}]) {
+if('entity @e[tag=boat_marker,tag=village_dock,limit=1,distance=12..]') {
+/setblock -62 -41 12 barrier
+/setblock -63 -41 12 barrier
+/setblock -62 -42 12 barrier
+/setblock -63 -42 12 barrier
+dock_state village_dock = 0
 }}}
 
 
@@ -238,6 +305,12 @@ dock_state lighthouse_dock = 0
 /setblock 11 -42 134 barrier
 /setblock 11 -41 134 barrier
 dock_state jungle_dock = 0
+//barriers for village_dock
+/setblock -62 -41 12 barrier
+/setblock -63 -41 12 barrier
+/setblock -62 -42 12 barrier
+/setblock -63 -42 12 barrier
+dock_state village_dock = 0
 /kill @e[tag=calledBoat]
 
 
@@ -256,9 +329,15 @@ if(dock_state lighthouse_dock == 0) {
 }}}
 //horn listener for jungle_dock
 at(@s){
-if('entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=..5]') {
+if('entity @e[tag=boat_marker,tag=jungle_dock,limit=1,distance=..15]') {
 if(dock_state jungle_dock == 0) {
 /function escapemap:boat/docks/call_boat/jungle_dock
+}}}
+//horn listener for village_dock
+at(@s){
+if('entity @e[tag=boat_marker,tag=village_dock,limit=1,distance=..8]') {
+if(dock_state village_dock == 0) {
+/function escapemap:boat/docks/call_boat/village_dock
 }}}
 
 
@@ -285,4 +364,10 @@ dock_state lighthouse_dock = 0
 /setblock 11 -41 134 barrier
 
 dock_state jungle_dock = 0
+/setblock -62 -41 12 barrier
+/setblock -63 -41 12 barrier
+/setblock -62 -42 12 barrier
+/setblock -63 -42 12 barrier
+
+dock_state village_dock = 0
 

@@ -8,4 +8,4 @@ execute store result storage escapemap:tmp raycast int 1 run scoreboard players 
 execute if data storage escapemap:tmp {raycast:2} run scoreboard players set EP ep_active 3
 execute unless data storage escapemap:tmp {raycast:2} run scoreboard players set EP ep_active 0
 execute if data storage escapemap:tmp {raycast:2} run function escapemap:super_secrets/lighthouse/controller/complete
-attribute @p minecraft:movement_speed modifier remove ep
+execute as @a run attribute @s minecraft:movement_speed modifier remove ep

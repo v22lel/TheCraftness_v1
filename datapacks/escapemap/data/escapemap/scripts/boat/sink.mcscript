@@ -1,0 +1,38 @@
+#file: ./sink/tick
+//iceberg_sink
+
+at (@e[tag=iceberg_sink,limit=1]) {
+    as (@e[tag=calledBoat,distance=..1.7,limit=1]) {
+        if ('predicate escapemap:moving_boat') {
+            /function escapemap:boat/sink
+        }
+    }
+}
+
+
+#file: ./sink
+asat (@e[tag=calledBoat,limit=1]) {
+    /data modify entity @s Motion[1] set value -0.3
+    /schedule function escapemap:boat/sink0 30t replace
+    /schedule function escapemap:boat/sink0.5 50t replace
+    /schedule function escapemap:boat/sink1 5s replace
+    /schedule function escapemap:boat/sink1.5 6s replace
+    /tag @s add sunkenBoat
+    /tag @s remove calledBoat
+}
+
+#file: ./sink0
+/effect give @p minecraft:blindness 8 255
+
+#file: ./sink0.5
+/posteffect add @p escapemap:full_blind
+
+#file: ./sink1
+/tp @p $(SPAWN)
+/kill @e[tag=sunkenBoat]
+/function escapemap:boat/docks/reset
+
+#file: ./sink1.5
+as (@a) {
+    /posteffect remove @s escapemap:full_blind
+}

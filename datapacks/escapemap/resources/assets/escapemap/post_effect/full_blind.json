@@ -1,0 +1,10 @@
+{
+  "targets": {},
+  "passes": [
+    {
+      "vertex_shader": "escapemap:post/full_blind",
+      "fragment_shader": "escapemap:post/full_blind",
+      "output": "minecraft:main"
+    }
+  ]
+}

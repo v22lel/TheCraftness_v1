@@ -34,3 +34,8 @@ data remove block -178 -37 -57 Items
 data remove block -109 -37 40 Items
 data remove block -168 -37 -47 Items
 data remove block -112 -37 40 Items
+data remove block -59 -41 24 Items
+data remove block -59 -41 20 Items
+data remove block -59 -41 19 Items
+data remove block -69 -41 17 Items
+data remove block -69 -42 16 Items

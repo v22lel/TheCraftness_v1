@@ -9,4 +9,4 @@ execute if data storage escapemap:tmp {raycast:0} run scoreboard players set EP 
 execute if data storage escapemap:tmp {raycast:0} run function escapemap:super_secrets/lighthouse/outline/reset
 execute if data storage escapemap:tmp {raycast:0} run attribute @p minecraft:movement_speed modifier add ep -1.0 add_value
 execute unless data storage escapemap:tmp {raycast:0} run scoreboard players set EP ep_active 0
-execute unless data storage escapemap:tmp {raycast:0} run attribute @p minecraft:movement_speed modifier remove ep
+execute unless data storage escapemap:tmp {raycast:0} as @a run attribute @s minecraft:movement_speed modifier remove ep

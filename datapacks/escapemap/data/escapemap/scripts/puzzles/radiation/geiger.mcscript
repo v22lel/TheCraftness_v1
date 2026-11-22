@@ -1,0 +1,12 @@
+const geiger_loc = '-9 -43 -2'
+var geiger_enabled P = 1
+
+#file: ./geiger/reset
+/stopsound @a master minecraft:geigercounter
+/function escapemap:puzzles/radiation/geiger/play
+
+#file: ./geiger/play
+if(geiger_enabled P == 1) {
+    /playsound minecraft:geigercounter master @a $(geiger_loc) 1 1
+    /schedule function escapemap:puzzles/radiation/geiger/play 73s replace
+}

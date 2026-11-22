@@ -7,7 +7,11 @@
 setblock -110 -39 107 minecraft:air
 setblock -120 -37 104 smooth_red_sandstone
 setblock -109 -37 105 minecraft:waxed_oxidized_copper_bulb
-setblock -111 -37 107 minecraft:comparator[mode=subtract,facing=west]
+setblock -115 -39 93 air
+setblock -113 -39 93 air
+setblock -114 -37 93 minecraft:waxed_oxidized_copper_bulb
+setblock -110 -39 87 air
+setblock -109 -37 87 minecraft:waxed_oxidized_copper_bulb
 setblock -117 -37 108 minecraft:pale_oak_leaves[persistent=true]
 setblock -119 -36 99 minecraft:pale_oak_leaves[persistent=true]
 setblock -118 -37 98 minecraft:pale_oak_leaves[persistent=true]
@@ -15,4 +19,6 @@ clone -125 -48 120 -125 -48 120 -129 -32 120
 clone -125 -48 118 -125 -48 118 -119 -37 98
 setblock -116 -37 100 minecraft:soul_campfire[lit=false]
 setblock -119 -36 98 minecraft:waxed_copper_bulb[lit=false]
+setblock -106 -38 77 minecraft:soul_campfire[lit=false]
+setblock -107 -37 83 minecraft:waxed_copper_bulb[lit=false]
 scoreboard players set @a spawn_secret 0

@@ -23,3 +23,8 @@ setblock 12 -41 135 barrier
 setblock 11 -42 134 barrier
 setblock 11 -41 134 barrier
 scoreboard players set jungle_dock dock_state 0
+setblock -62 -41 12 barrier
+setblock -63 -41 12 barrier
+setblock -62 -42 12 barrier
+setblock -63 -42 12 barrier
+scoreboard players set village_dock dock_state 0

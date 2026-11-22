@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:movement": {
+      "horizontal_speed": {
+        "min": 2.0
+      }
+    },
+    "minecraft:passenger": {
+      "minecraft:type_specific/player": {
+        "gamemode": ["adventure"]
+      }
+    }
+  }
+}

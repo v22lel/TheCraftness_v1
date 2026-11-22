@@ -6,7 +6,7 @@
 ######
 function escapemap:super_secrets/lighthouse/outline/reset
 data remove entity @e[tag=ep_input,limit=1] attack
-attribute @p minecraft:movement_speed modifier remove ep
+execute as @a run attribute @s minecraft:movement_speed modifier remove ep
 
 
 

@@ -29,7 +29,13 @@ modaljs clear_inventories() {
         "-178 -37 -57",
         "-109 -37 40",
         "-168 -37 -47",
-        "-112 -37 40"];
+        "-112 -37 40",
+        "-59 -41 24",
+        "-59 -41 20",
+        "-59 -41 19",
+        "-69 -41 17",
+        "-69 -42 16",
+    ];
     let output = "";
     for (var container of containers) {
         output += `data remove block ${container} Items\n`;

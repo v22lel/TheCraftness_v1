@@ -1,0 +1,114 @@
+var dock_notes
+
+#file: ./dock_notes/reset
+dock_notes P = 0
+dock_notes M = 0
+dock_notes C = 0
+
+/setblock 19 -41 131 minecraft:waxed_oxidized_copper_bulb[lit=false,powered=false]
+/fill 19 -42 125 19 -42 130 air
+
+// sand gold wood glass emerald cobble wool
+#file: ./dock_notes/sand
+unless (dock_notes M == 0) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/gold
+unless (dock_notes M == 1) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/wood
+unless (dock_notes M == 2) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/glass
+unless (dock_notes M == 3) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/emerald
+unless (dock_notes M == 4) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/cobble
+unless (dock_notes M == 5) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/wool
+unless (dock_notes M == 6) {
+    dock_notes M += 999
+} else {
+   dock_notes M += 1
+}
+/function escapemap:puzzles/jungle/dock_notes/count
+
+#file: ./dock_notes/count
+if (dock_notes P == 0) {
+    dock_notes C += 1
+
+    if (dock_notes C == 1) {
+        /setblock 19 -42 125 redstone_block
+    }
+    if (dock_notes C == 2) {
+        /setblock 19 -42 126 redstone_block
+    }
+    if (dock_notes C == 3) {
+        /setblock 19 -42 127 redstone_block
+    }
+    if (dock_notes C == 4) {
+        /setblock 19 -42 128 redstone_block
+    }
+    if (dock_notes C == 5) {
+        /setblock 19 -42 129 redstone_block
+    }
+    if (dock_notes C == 6) {
+        /setblock 19 -42 130 redstone_block
+    }
+
+    if (dock_notes C == 7) {
+        if (dock_notes M == 7) {
+            /function escapemap:puzzles/jungle/dock_notes/complete
+        } else {
+            /function escapemap:puzzles/jungle/dock_notes/fail
+        }
+    }
+}
+
+
+#file: ./dock_notes/fail
+/execute as @a at @s run playsound minecraft:erreur master @s ~ ~ ~ 1 1
+dock_notes C = 0
+dock_notes M = 0
+/fill 19 -42 125 19 -42 130 air
+// fail sound
+
+#file: ./dock_notes/complete
+if(dock_notes P == 0) {
+    /function escapemap:puzzles/jungle/dock_door/open
+    /setblock 19 -41 131 minecraft:waxed_oxidized_copper_bulb[lit=true,powered=false]
+    /function escapemap:puzzles/complete
+    dock_notes P = 1
+}

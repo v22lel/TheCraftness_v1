@@ -1,0 +1,10 @@
+#file: ./dock_door/reset
+/setblock 17 -39 132 minecraft:iron_door[hinge=left,facing=north,half=upper,open=true,powered=true] strict
+/setblock 17 -40 132 minecraft:iron_door[hinge=left,facing=north,half=lower,open=true,powered=true] strict
+/setblock 16 -39 131 minecraft:lever[powered=false,facing=west,face=wall]
+/setblock 19 -39 131 air destroy
+
+#file: ./dock_door/open
+/setblock 17 -39 132 minecraft:iron_door[hinge=right,facing=east,half=upper,open=true,powered=true] strict
+/setblock 17 -40 132 minecraft:iron_door[hinge=right,facing=east,half=lower,open=true,powered=true] strict
+/playsound minecraft:block.iron_door.open master @a 17 -39 132 1 1
